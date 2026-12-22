@@ -59,6 +59,10 @@ rmarkdown::render("analysis/airbnb_pricing_analysis.Rmd")
 
 The R analysis and the report use the same model and reach the same estimate and recommendation. Their room-type coefficients look different because the R analysis compares against entire homes and the report compares against private rooms. This does not change the predictions.
 
+## My role
+
+I (Igor Lopes) worked on the R code and the data checks, including checking the dataset for missing values, duplicates and outliers.
+
 ## Team
 
 Clifford Weed, Igor Lopes, Lyse-Myrtha Marcelus and Yadiris Vega
